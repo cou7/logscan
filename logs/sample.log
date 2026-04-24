@@ -1,0 +1,10 @@
+2026-04-21 10:15:23 INFO Connection from 192.168.1.100 established
+2026-04-21 10:15:24 WARNING Suspicious activity detected from 10.0.0.50
+2026-04-21 10:15:25 ERROR File hash mismatch: a1b2c3d4e5f6789012345678901234567890123456789012345678901234abcd
+2026-04-21 10:15:26 INFO User login from 172.16.0.25
+2026-04-21 10:15:27 ALERT Malware detected! Hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-04-21 10:15:28 INFO Request from 8.8.8.8 processed
+2026-04-21 10:15:29 WARNING Failed login attempt from 192.168.1.200
+2026-04-21 10:15:30 ERROR Suspicious file: d41d8cd98f00b204e9800998ecf8427e
+2026-04-21 10:15:31 INFO Backup completed successfully
+2026-04-21 10:15:32 ALERT Potential C2 communication: 45.33.32.156
